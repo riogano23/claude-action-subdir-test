@@ -18,5 +18,6 @@ jobs:
         run: pwd; ls -la ../../.claude/ || ls -la .claude/ || true
       - uses: anthropics/claude-code-action@v1
         with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          anthropic_api_key: sk-ant-test-invalid
           prompt: "say hi"
